@@ -90,7 +90,7 @@ for (i in 1:8) {
 #plot results:
 optomotor$wavelength=c(4.8,5.8,7.2,9.7,15,20,24,40) 
 optomotor$stripes=c(75,62,50,37,24,18,15,9)
-optomotor$mean <- rowMeans(optomotor[1:12])
+optomotor$mean <- rowMeans(optomotor[1:NofFlies])
 optomotor$se <- apply(optomotor[, 1:NofFlies], 1, function(x) sd(x)/sqrt(length(x)))
 
 
